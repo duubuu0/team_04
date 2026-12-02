@@ -71,3 +71,14 @@ body {
   margin-bottom: 14px;
 }
 
+#start-screen h1 span {
+  color: var(--accent);
+}
+
+.subtitle {
+  color: var(--muted);
+  line-height: 1.6;
+  margin-bottom: 28px;
+  font-size: 15px;
+}
+
