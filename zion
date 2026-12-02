@@ -48,6 +48,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ISTJ: {
         title: "다키스트 아워",
+        image: "assets/images/movies/eeaaao.jpg",
         summary: "책임감과 원칙으로 흔들림 없이 역할을 다하는 현실주의자형",
         reason: "위기의 순간 원칙과 책임을 지키는 지도자의 이야기입니다."
     },
