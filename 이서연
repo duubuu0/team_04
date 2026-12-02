@@ -35,3 +35,14 @@ function resetQuiz() {
   currentIndex = 0;
   scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, P: 0, J: 0 };
 }
+
+function setImageWithFallback(imgEl, src, altText) {
+  imgEl.src = src;
+  imgEl.alt = altText;
+  imgEl.onerror = () => {
+    imgEl.style.display = "none";
+  };
+  imgEl.onload = () => {
+    imgEl.style.display = "block";
+  };
+}
