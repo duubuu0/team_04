@@ -25,6 +25,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     INFJ: {
         title: "죽은 시인의 사회",
+        image: "assets/images/movies/dead-poets-society.jpg",
         summary: "깊은 공감과 신념으로 진정한 가치를 찾는 조언가형",
         reason: "삶의 의미와 신념, 자신만의 길을 찾아가는 이야기입니다."
     },
