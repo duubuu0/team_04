@@ -4,3 +4,12 @@ const resultScreen = document.getElementById("result-screen");
 
 const startBtn = document.getElementById("start-btn");
 const retryBtn = document.getElementById("retry-btn");
+
+const questionCountEl = document.getElementById("question-count");
+const questionAxisEl = document.getElementById("question-axis");
+const progressFillEl = document.getElementById("progress-fill");
+const sceneImageEl = document.getElementById("scene-image");
+const movieTagEl = document.getElementById("movie-tag");
+const questionTextEl = document.getElementById("question-text");
+const choiceABtn = document.getElementById("choice-a");
+const choiceBBtn = document.getElementById("choice-b");
