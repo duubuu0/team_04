@@ -91,6 +91,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ESFP: {
         title: "라라랜드",
+        image: "assets/images/movies/la-la-land.jpg",
         summary: "현재의 즐거움과 열정으로 주변을 밝히는 자유로운 스타형",
         reason: "생생한 에너지와 꿈을 향한 설렘을 가득 담은 작품입니다."
     }
