@@ -19,6 +19,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ENTP: {
         title: "소셜 네트워크",
+        image: "assets/images/movies/social-network.jpg",
         summary: "아이디어와 토론으로 판을 바꾸는 혁신가형",
         reason: "기발한 발상과 도전 정신, 논쟁과 경쟁을 즐기는 사람에게 추천합니다."
     },
