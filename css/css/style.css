@@ -41,3 +41,8 @@ body {
   box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
 }
 
+.screen.active {
+  display: block;
+  animation: fadeIn 0.25s ease;
+}
+
