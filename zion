@@ -79,6 +79,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ISFP: {
         title: "어바웃 타임",
+        image: "assets/images/movies/about-time.jpg",
         summary: "소소한 순간의 온기와 감성을 소중히 여기는 예술가형",
         reason: "일상의 아름다움과 사랑하는 사람들과 보내는 시간의 소중함을 전합니다."
     },
