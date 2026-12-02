@@ -160,3 +160,29 @@ body {
   transform: scale(0.99);
 }
 
+.primary-btn {
+  width: 100%;
+  background: var(--primary);
+  color: #fff;
+}
+
+.primary-btn:hover {
+  background: var(--primary-hover);
+}
+
+.choice-btn {
+  text-align: left;
+  background: var(--card-soft);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.choice-btn:hover {
+  background: #334155;
+  border-color: var(--accent);
+}
+
+#result-screen {
+  text-align: center;
+}
+
