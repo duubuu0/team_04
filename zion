@@ -73,6 +73,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ISTP: {
         title: "드라이브",
+        image: "assets/images/movies/drive.jpg",
         summary: "침착한 관찰력과 행동력으로 상황을 돌파하는 장인형",
         reason: "말보다 행동으로 보여주는 주인공과 감각적인 연출이 인상적인 영화입니다."
     },
