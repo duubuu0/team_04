@@ -20,3 +20,6 @@ const traitBarsEl = document.getElementById("trait-bars");
 const recMovieImageEl = document.getElementById("rec-movie-image");
 const recMovieTitleEl = document.getElementById("rec-movie-title");
 const recMovieReasonEl = document.getElementById("rec-movie-reason");
+
+let currentIndex = 0;
+let scores = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, P: 0, J: 0 };
