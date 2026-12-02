@@ -1,6 +1,7 @@
 const MOVIE_RECOMMENDATIONS = {
     INTJ: {
         title: "인셉션",
+        image: "assets/images/movies/inception.jpg",
         summary: "전략적 사고와 깊은 통찰을 지닌 설계자형",
         reason: "복잡한 구조와 치밀한 복선, 철학적인 질문을 좋아하는 유형에게 추천합니다."
     },
