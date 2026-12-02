@@ -1,0 +1,36 @@
+const QUESTIONS = [
+  // E / I (3문항)
+  {
+    id: 1,
+    axis: "EI",
+    movie: "나 홀로 집에",
+    image: "assets/images/home-alone.jpg",
+    question: "나 혼자 집에 있는 상황이 나에게는...",
+    options: [
+      { text: "심심하고 외로워서 친구나 사람을 찾게 된다", score: { E: 1 } },
+      { text: "방해받지 않고 자유로워서 좋다", score: { I: 1 } }
+    ]
+  },
+  {
+    id: 2,
+    axis: "EI",
+    movie: "퀸카로 살아남는 법",
+    image: "assets/images/mean-girls.jpg",
+    question: "모르는 사람들이 가득한 파티에 초대받았다면?",
+    options: [
+      { text: "갈 수 있다! 새로운 사람들과 어울리는 게 재밌다", score: { E: 1 } },
+      { text: "부담스럽다. 아는 사람이 없으면 가기 망설여진다", score: { I: 1 } }
+    ]
+  },
+  {
+    id: 3,
+    axis: "EI",
+    movie: "마블",
+    image: "assets/images/marvel.jpg",
+    question: "힘든 전투가 끝난 뒤 나는 어떤 상태일까?",
+    options: [
+      { text: "함께 싸운 동료들과 이야기 나누며 에너지를 채운다", score: { E: 1 } },
+      { text: "조용한 곳에서 혼자 쉬면서 기력을 회복하고 싶다", score: { I: 1 } }
+    ]
+  }
+];
