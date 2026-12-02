@@ -1,1 +1,1 @@
-git test
+const MOVIE_RECOMMENDATIONS = {}
