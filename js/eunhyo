@@ -102,5 +102,40 @@ const QUESTIONS = [
       { text: "냉정하게 생존 확률과 상황을 먼저 분석한다", score: { T: 1 } },
       { text: "함께하는 사람의 감정과 관계가 최우선이다", score: { F: 1 } }
     ]
+  },
+
+  // P / J (3문항)
+  {
+    id: 10,
+    axis: "PJ",
+    movie: "미션 임파서블",
+    image: "assets/images/mission-impossible.jpg",
+    question: "오랜 시간 작전을 짜두었는데 계획이 틀어지면?",
+    options: [
+      { text: "현장에서 즉흥적으로 변수를 해결하는 것도 재밌다", score: { P: 1 } },
+      { text: "계획대로 흘러가지 않아 답답하고 짜증이 난다", score: { J: 1 } }
+    ]
+  },
+  {
+    id: 11,
+    axis: "PJ",
+    movie: "짱구는 못 말려",
+    image: "assets/images/shin-chan.jpg",
+    question: "이슬이 누나가 놀러 온다고 했을 때 나는?",
+    options: [
+      { text: "미리 정하기보다 그날 분위기대로 논다", score: { P: 1 } },
+      { text: "무엇을 할지 미리 생각하고 계획한다", score: { J: 1 } }
+    ]
+  },
+  {
+    id: 12,
+    axis: "PJ",
+    movie: "클루리스",
+    image: "assets/images/clueless.jpg",
+    question: "중요한 약속이나 데이트 전에 옷을 고를 때?",
+    options: [
+      { text: "그냥 당일에 기분에 따라 정한다", score: { P: 1 } },
+      { text: "미리 입어보고 코디를 완성해 둔다", score: { J: 1 } }
+    ]
   }
 ];
