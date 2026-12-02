@@ -55,6 +55,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ISFJ: {
         title: "인턴",
+        image: "assets/images/movies/the-intern.jpg",
         summary: "세심한 배려와 성실함으로 주변을 지키는 수호자형",
         reason: "배려와 성실함, 세대를 초월한 우정을 담은 따뜻한 영화입니다."
     },
