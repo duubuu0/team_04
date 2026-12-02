@@ -32,5 +32,40 @@ const QUESTIONS = [
       { text: "함께 싸운 동료들과 이야기 나누며 에너지를 채운다", score: { E: 1 } },
       { text: "조용한 곳에서 혼자 쉬면서 기력을 회복하고 싶다", score: { I: 1 } }
     ]
+  },
+
+  // S / N (3문항)
+  {
+    id: 4,
+    axis: "SN",
+    movie: "해리포터",
+    image: "assets/images/harry-potter.jpg",
+    question: "이 영화를 보면서 나는...",
+    options: [
+      { text: "마법 주문이나 설정 같은 현실적인 디테일에 눈이 간다", score: { S: 1 } },
+      { text: "어느 기숙사에 배정될지, 내가 마법사가 된다면 어떨지 상상해 봤다", score: { N: 1 } }
+    ]
+  },
+  {
+    id: 5,
+    axis: "SN",
+    movie: "월터의 상상은 현실이 된다",
+    image: "assets/images/walter-mitty.jpg",
+    question: "일상 속에서 멍하니 새로운 세계나 모험을 상상하는 편인가?",
+    options: [
+      { text: "눈앞에 당장 해야 할 현실과 일상에 집중하는 편이다", score: { S: 1 } },
+      { text: "이런 상상을 자주 한다! 머릿속 이야기가 끊이지 않는다", score: { N: 1 } }
+    ]
+  },
+  {
+    id: 6,
+    axis: "SN",
+    movie: "인셉션",
+    image: "assets/images/inception.jpg",
+    question: "꿈을 꾸었을 때 비현실적인 장면을 보면?",
+    options: [
+      { text: "말이 안 된다고 생각하거나 현실과 연결해 떠올린다", score: { S: 1 } },
+      { text: "그 자체를 즐기고 상징이나 의미를 생각해 본다", score: { N: 1 } }
+    ]
   }
 ];
