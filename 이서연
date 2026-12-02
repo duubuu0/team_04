@@ -88,3 +88,39 @@ function calculateMBTI() {
   const pj = scores.P >= scores.J ? "P" : "J";
   return `${ei}${sn}${tf}${pj}`;
 }
+
+function showResult() {
+  const mbti = calculateMBTI();
+  const movieInfo = MOVIE_RECOMMENDATIONS[mbti] || {
+    title: "인셉션",
+    image: "assets/images/movies/inception.jpg",
+    summary: "나만의 색깔을 가진 개성 있는 유형",
+    reason: "영화 속 이야기처럼 나만의 시선으로 세상을 바라보는 유형입니다."
+  };
+
+  mbtiTypeEl.textContent = mbti;
+  mbtiSummaryEl.textContent = movieInfo.summary;
+  setImageWithFallback(recMovieImageEl, movieInfo.image, `${movieInfo.title} 영화 사진`);
+  recMovieTitleEl.textContent = `《${movieInfo.title}》`;
+  recMovieReasonEl.textContent = movieInfo.reason;
+
+  traitBarsEl.innerHTML = `
+    <div class="trait-row"><span>외향 (E) ${scores.E}</span><span>내향 (I) ${scores.I}</span></div>
+    <div class="trait-row"><span>감각 (S) ${scores.S}</span><span>직관 (N) ${scores.N}</span></div>
+    <div class="trait-row"><span>사고 (T) ${scores.T}</span><span>감정 (F) ${scores.F}</span></div>
+    <div class="trait-row"><span>인식 (P) ${scores.P}</span><span>판단 (J) ${scores.J}</span></div>
+  `;
+
+  switchScreen(resultScreen);
+}
+
+startBtn.addEventListener("click", () => {
+  resetQuiz();
+  switchScreen(quizScreen);
+  renderQuestion();
+});
+
+retryBtn.addEventListener("click", () => {
+  resetQuiz();
+  switchScreen(startScreen);
+});
