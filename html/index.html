@@ -44,6 +44,28 @@
         </div>
       </div>
     </section>
+
+    <!-- 결과 화면 -->
+    <section id="result-screen" class="screen">
+      <p class="result-label">나의 영화 속 MBTI 유형</p>
+      <h2 id="mbti-type" class="mbti-type">INFP</h2>
+      <p id="mbti-summary" class="mbti-summary">유형 요약 설명</p>
+
+      <div id="trait-bars" class="trait-bars"></div>
+
+      <div class="movie-recommendation">
+        <div class="rec-image-box">
+          <img id="rec-movie-image" src="" alt="추천 영화 이미지" />
+        </div>
+        <span class="rec-badge">추천 영화</span>
+        <h3 id="rec-movie-title" class="rec-movie-title">작은 아씨들</h3>
+        <p id="rec-movie-reason" class="rec-movie-reason">추천 이유가 여기에 표시됩니다.</p>
+      </div>
+
+      <div class="result-actions">
+        <button id="retry-btn" class="btn primary-btn">다시 테스트하기</button>
+      </div>
+    </section>
   </div>
 
   <script src="js/questions.js"></script>
