@@ -61,6 +61,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ESTJ: {
         title: "탑건: 매버릭",
+        image: "assets/images/movies/top-gun-maverick.jpg",
         summary: "실행력과 리더십으로 조직을 이끄는 관리자형",
         reason: "책임감과 실력, 조직을 이끄는 리더십을 다룬 작품입니다."
     },
