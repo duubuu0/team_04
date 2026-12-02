@@ -65,3 +65,9 @@ body {
   text-align: center;
 }
 
+#start-screen h1 {
+  font-size: 28px;
+  line-height: 1.35;
+  margin-bottom: 14px;
+}
+
