@@ -82,3 +82,15 @@ body {
   font-size: 15px;
 }
 
+.progress-wrapper {
+  margin-bottom: 20px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
