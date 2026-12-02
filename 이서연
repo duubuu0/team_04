@@ -66,3 +66,25 @@ function renderQuestion() {
   choiceABtn.onclick = () => handleSelect(q.options[0].score);
   choiceBBtn.onclick = () => handleSelect(q.options[1].score);
 }
+
+
+function handleSelect(selectedScore) {
+  Object.entries(selectedScore).forEach(([trait, val]) => {
+    scores[trait] = (scores[trait] || 0) + val;
+  });
+
+  currentIndex += 1;
+  if (currentIndex < QUESTIONS.length) {
+    renderQuestion();
+  } else {
+    showResult();
+  }
+}
+
+function calculateMBTI() {
+  const ei = scores.E >= scores.I ? "E" : "I";
+  const sn = scores.S >= scores.N ? "S" : "N";
+  const tf = scores.T >= scores.F ? "T" : "F";
+  const pj = scores.P >= scores.J ? "P" : "J";
+  return `${ei}${sn}${tf}${pj}`;
+}
