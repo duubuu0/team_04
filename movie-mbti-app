@@ -1,1 +1,22 @@
-
+movie-mbti-app/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   ├── questions.js
+│   ├── movies.js
+│   └── app.js
+└── assets/
+    └── images/
+        ├── home-alone.jpg
+        ├── mean-girls.jpg
+        ├── marvel.jpg
+        ├── harry-potter.jpg
+        ├── walter-mitty.jpg
+        ├── inception.jpg
+        ├── twilight.jpg
+        ├── five-feet-apart.jpg
+        ├── train-to-busan.jpg
+        ├── mission-impossible.jpg
+        ├── shin-chan.jpg
+        └── clueless.jpg
