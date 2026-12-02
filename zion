@@ -37,6 +37,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ENFJ: {
         title: "위대한 쇼맨",
+        image: "assets/images/movies/greatest-showman.jpg",
         summary: "사람들의 마음을 움직여 비전을 현실로 만드는 선도자형",
         reason: "사람들을 하나로 모으고 꿈을 현실로 만들어 가는 열정적인 이야기입니다."
     },
