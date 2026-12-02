@@ -134,3 +134,29 @@ body {
   margin-bottom: 8px;
 }
 
+.question-text {
+  font-size: 19px;
+  line-height: 1.45;
+  margin-bottom: 22px;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 15px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.99);
+}
+
