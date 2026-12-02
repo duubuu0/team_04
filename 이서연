@@ -46,3 +46,23 @@ function setImageWithFallback(imgEl, src, altText) {
     imgEl.style.display = "block";
   };
 }
+
+function renderQuestion() {
+  const q = QUESTIONS[currentIndex];
+  const total = QUESTIONS.length;
+
+  questionCountEl.textContent = `질문 ${currentIndex + 1} / ${total}`;
+  questionAxisEl.textContent = q.axis.split("").join(" / ");
+  progressFillEl.style.width = `${((currentIndex + 1) / total) * 100}%`;
+
+  movieTagEl.textContent = `🎬 ${q.movie}`;
+  questionTextEl.textContent = q.question;
+
+  setImageWithFallback(sceneImageEl, q.image, `${q.movie} 장면`);
+
+  choiceABtn.textContent = q.options[0].text;
+  choiceBBtn.textContent = q.options[1].text;
+
+  choiceABtn.onclick = () => handleSelect(q.options[0].score);
+  choiceBBtn.onclick = () => handleSelect(q.options[1].score);
+}
