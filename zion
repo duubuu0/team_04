@@ -13,6 +13,11 @@ const MOVIE_RECOMMENDATIONS = {
         title: "더 울프 오브 월 스트리트",
         summary: "목표를 향해 거침없이 나아가는 추진력 있는 리더형",
         reason: "야망과 성공 욕구, 권력의 이면을 "
+    },
+    ENTP: {
+        title: "소셜 네트워크",
+        summary: "아이디어와 토론으로 판을 바꾸는 혁신가형",
+        reason: "기발한 발상과 도전 정신, 논쟁과 경쟁을 즐기는 사람에게 추천합니다."
     }
     
 }
