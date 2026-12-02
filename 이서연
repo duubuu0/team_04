@@ -3,3 +3,4 @@ const quizScreen = document.getElementById("quiz-screen");
 const resultScreen = document.getElementById("result-screen");
 
 const startBtn = document.getElementById("start-btn");
+const retryBtn = document.getElementById("retry-btn");
