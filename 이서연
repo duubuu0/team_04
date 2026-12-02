@@ -13,3 +13,10 @@ const movieTagEl = document.getElementById("movie-tag");
 const questionTextEl = document.getElementById("question-text");
 const choiceABtn = document.getElementById("choice-a");
 const choiceBBtn = document.getElementById("choice-b");
+
+const mbtiTypeEl = document.getElementById("mbti-type");
+const mbtiSummaryEl = document.getElementById("mbti-summary");
+const traitBarsEl = document.getElementById("trait-bars");
+const recMovieImageEl = document.getElementById("rec-movie-image");
+const recMovieTitleEl = document.getElementById("rec-movie-title");
+const recMovieReasonEl = document.getElementById("rec-movie-reason");
