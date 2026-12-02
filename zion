@@ -67,6 +67,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ESFJ: {
         title: "월터의 상상은 현실이 된다",
+        image: "assets/images/movies/walter-mitty.jpg",
         summary: "사람들과 어울리며 새로운 경험으로 일상을 넓히는 조화로운 소통가형",
         reason: "평범한 일상에서 벗어나 새로운 세상과 사람들을 만나는 이야기입니다."
     },
