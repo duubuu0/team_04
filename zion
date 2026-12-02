@@ -85,6 +85,7 @@ const MOVIE_RECOMMENDATIONS = {
     },
     ESTP: {
         title: "매드 맥스: 분노의 도로",
+        image: "assets/images/movies/mad-max.jpg",
         summary: "순발력과 대담함으로 현장을 장악하는 모험가형",
         reason: "거침없는 속도감과 긴장감, 극한의 상황에서 펼쳐지는 행동력을 보여줍니다."
     },
